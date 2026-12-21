@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "SOUQ IRAQ",
+    "slug": "souq-iraq",
+    "scheme": "souqiraq",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"]
+  }
+}
